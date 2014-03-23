@@ -1,1 +1,2 @@
-Welcome to the Game wiki!
+Welcome to the Astro Wiki!
+
