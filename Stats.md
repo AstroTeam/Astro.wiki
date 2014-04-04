@@ -1,3 +1,5 @@
+[Back to Home](https://github.com/AstroTeam/Astro/wiki)
+
 ○ Strength - Base melee weapon damage and melee accuracy. 
 Governs axes, swords, and maces. A large enough value may be required for some weapons and armor.
 
