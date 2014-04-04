@@ -1,3 +1,5 @@
+[Back to Home](https://github.com/AstroTeam/Astro/wiki)
+
 This will your character which explore the Astroverius.
 
 # Race
