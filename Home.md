@@ -4,7 +4,7 @@
 
 
 
-Please visit our [GitHub pages](http://astroteam.github.io/Astro/)
+Please visit our [Astro website](http://astroteam.github.io/Astro/)
 
 Please go to our Wikipedia Page, [Astro (Roguelike)](https://en.wikipedia.org/wiki/User:Intellectualtheft/Astro_(Roguelike)) for more info!
 
