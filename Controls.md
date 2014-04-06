@@ -1,3 +1,5 @@
+[Back to Home](https://github.com/AstroTeam/Astro/wiki)
+
 Playing the game can either be done on a keyboard or with an Xbox 360 Controller.
 
 ### QWERTY Keyboard
