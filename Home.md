@@ -3,6 +3,9 @@
 ![Astro Logo](http://meghanking.com/astroWiki/astroLogo.jpg)
 
 
+
+Please visit our [GitHub pages](http://astroteam.github.io/Astro/)
+
 Please go to our Wikipedia Page, [Astro (Roguelike)](https://en.wikipedia.org/wiki/User:Intellectualtheft/Astro_(Roguelike)) for more info!
 
 ### Game Story
