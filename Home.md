@@ -17,4 +17,4 @@ Astro (Roguelike) is a sci-fi themed, roguelike, RPG. It is written in C++, util
 
 [Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
 
-[Meet the Developers!][Controls](https://github.com/AstroTeam/Astro/wiki/Developers)
+[Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
