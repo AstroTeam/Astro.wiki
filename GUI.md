@@ -45,5 +45,3 @@ This screens holds all of the info about a square unit on the map, called a tile
 [Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
 
 [Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
-
-[Astro (Roguelike) Wikipedia Page](https://en.wikipedia.org/wiki/User:Intellectualtheft/Astro_(Roguelike))
