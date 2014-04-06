@@ -43,3 +43,26 @@ To attack a vending machine, press the ~, you can go to hostile and non hostile 
 
 ### Cleaner Bot
 Non Hostile. They randomly spawn on the map. All cleaner bots start out as inactive. If they sense an infected tile near them, they will move around to infected tiles and clean.
+
+
+
+## Contents
+[Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)
+
+[Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)
+
+[Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)
+
+[NPC](https://github.com/AstroTeam/Astro/wiki/NPC)
+
+[Items](https://github.com/AstroTeam/Astro/wiki/Items)
+
+[Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)
+
+[GUI](https://github.com/AstroTeam/Astro/wiki/GUI)
+
+[Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
+
+[Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
+
+[Astro (Roguelike) Wikipedia Page](https://en.wikipedia.org/wiki/User:Intellectualtheft/Astro_(Roguelike))
