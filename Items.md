@@ -33,5 +33,3 @@ This page includes any items that can be held or used by the player. The list is
 [Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
 
 [Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
-
-[Astro (Roguelike) Wikipedia Page](https://en.wikipedia.org/wiki/User:Intellectualtheft/Astro_(Roguelike))
