@@ -64,5 +64,3 @@ Non Hostile. They randomly spawn on the map. All cleaner bots start out as inact
 [Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
 
 [Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
-
-[Astro (Roguelike) Wikipedia Page](https://en.wikipedia.org/wiki/User:Intellectualtheft/Astro_(Roguelike))
