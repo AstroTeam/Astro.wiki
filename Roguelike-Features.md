@@ -13,8 +13,6 @@ Astro features many classic characteristics of roguelike games, including:
 ### Contents
 [Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)
 
-[Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)
-
 [Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)
 
 [NPC](https://github.com/AstroTeam/Astro/wiki/NPC)
