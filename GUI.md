@@ -10,6 +10,8 @@
 
 
 # Main Menu
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/GUI)
+
 This is the main menu page for Astro. It will allow you to select between different options, depending on what is available. When first running the program, the options are 
 * <b>New Game</b> which allows you to start exploring the Astroverious
 * <b>Exit</b> which will close the program entirely
@@ -17,6 +19,8 @@ This is the main menu page for Astro. It will allow you to select between differ
 
 
 # Character Selection Menu
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/GUI)
+
 When creating a new game, the first thing the player must do is select a race, class, and subclass of their character. The nuances between these is described more in [Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character). If the player would not like to pick their class, feel free to choose 'Done' which will select the default character.
 
 ### Main Character Selection Screen
@@ -33,6 +37,8 @@ When creating a new game, the first thing the player must do is select a race, c
 
 
 # Play Screen
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/GUI)
+
 ## Character Info Screen
 
 
@@ -50,6 +56,8 @@ This screens holds all of the info about a square unit on the map, called a tile
 
 
 ## Contents
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/GUI)
+
 [Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)
 
 [Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)
