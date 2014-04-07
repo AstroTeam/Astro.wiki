@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/AstroTeam/Astro/wiki)
 
-This will your character which explore the Astroverius.
+This will your character which explore the Astroverius. A player chooses between 1 race, 1 class, and 1 subclass when starting a new game. Your choice affects your abilities and starting items.
 
 # Race
 [Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
