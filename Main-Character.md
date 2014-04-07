@@ -43,8 +43,6 @@ This will your character which explore the Astroverius.
 
 [Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)
 
-[Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)
-
 [NPC](https://github.com/AstroTeam/Astro/wiki/NPC)
 
 [Items](https://github.com/AstroTeam/Astro/wiki/Items)
