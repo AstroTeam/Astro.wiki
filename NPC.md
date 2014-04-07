@@ -53,8 +53,6 @@ Non Hostile. They randomly spawn on the map. All cleaner bots start out as inact
 
 [Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)
 
-[NPC](https://github.com/AstroTeam/Astro/wiki/NPC)
-
 [Items](https://github.com/AstroTeam/Astro/wiki/Items)
 
 [Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)
