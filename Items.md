@@ -24,8 +24,6 @@ This page includes any items that can be held or used by the player. The list is
 
 [NPC](https://github.com/AstroTeam/Astro/wiki/NPC)
 
-[Items](https://github.com/AstroTeam/Astro/wiki/Items)
-
 [Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)
 
 [GUI](https://github.com/AstroTeam/Astro/wiki/GUI)
