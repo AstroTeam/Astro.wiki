@@ -70,8 +70,6 @@ This screens holds all of the info about a square unit on the map, called a tile
 
 [Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)
 
-[GUI](https://github.com/AstroTeam/Astro/wiki/GUI)
-
 [Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
 
 [Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
