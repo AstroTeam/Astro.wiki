@@ -71,5 +71,3 @@ Role in Development:
 [GUI](https://github.com/AstroTeam/Astro/wiki/GUI)
 
 [Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
-
-[Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
