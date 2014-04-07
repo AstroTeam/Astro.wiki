@@ -17,10 +17,10 @@ When creating a new game, the first thing the player must do is select a race, c
 ![Character Selection Screen Race](http://astroteam.github.io/Astro/website/characterSelectionScreenRace.jpg)
 
 ### Class
-![http://astroteam.github.io/Astro/website/characterSelectionScreenClass.jpg](Character Selection Screen Class)
+![Character Selection Screen Class](http://astroteam.github.io/Astro/website/characterSelectionScreenClass.jpg)
 
 ### Subclass
-![http://astroteam.github.io/Astro/website/characterSelectionScreenSubclass.jpg](Character Selection Screen Subclass)
+![Character Selection Screen Subclass](http://astroteam.github.io/Astro/website/characterSelectionScreenSubclass.jpg)
 
 
 # Play Screen
