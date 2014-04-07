@@ -15,6 +15,7 @@ This will your character which explore the Astroverius.
 [Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
 
 ## Marine
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
 
 ##Subclasses of Marine
 ### Infantry
@@ -22,6 +23,7 @@ This will your character which explore the Astroverius.
 ### Quartermaster
 
 ## Explorer
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
 
 ##Subclasses of Explorer
 
@@ -30,6 +32,7 @@ This will your character which explore the Astroverius.
 ### Merchant
 
 ## Mercenary
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
 
 ##Subclasses of Mercenary
 ### Assassin
