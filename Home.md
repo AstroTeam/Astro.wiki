@@ -1,6 +1,6 @@
 # Welcome to the Astro Wiki!
 
-![Astro Logo](http://meghanking.com/astroWiki/astroLogo.jpg)
+![Astro Logo](http://astroteam.github.io/Astro/website/astroLogo.jpg)
 
 Please visit our [Astro website](http://astroteam.github.io/Astro/)
 
