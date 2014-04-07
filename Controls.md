@@ -24,6 +24,4 @@ To use an Xbox 360 Controller, it will need to have a wired controller connected
 
 [GUI](https://github.com/AstroTeam/Astro/wiki/GUI)
 
-[Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
-
 [Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
