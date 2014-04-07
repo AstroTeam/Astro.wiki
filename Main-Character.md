@@ -3,6 +3,8 @@
 This will your character which explore the Astroverius.
 
 # Race
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
+
 ### Human
 
 ### Robot
@@ -10,28 +12,32 @@ This will your character which explore the Astroverius.
 ### Alien
 
 # Class
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
+
 ## Marine
 
-Subclasses
+##Subclasses of Marine
 ### Infantry
 ### Medic
 ### Quartermaster
 
 ## Explorer
 
-Subclasses
+##Subclasses of Explorer
+
 ### Survivalist
 ### Pirate
 ### Merchant
 
 ## Mercenary
 
-Subclasses
+##Subclasses of Mercenary
 ### Assassin
 ### Brute
 ### Hacker
 
 
+***
 ### Contents
 [Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)
 
