@@ -1,13 +1,26 @@
 [Back to Home](https://github.com/AstroTeam/Astro/wiki)
 
 # Main Menu
-
-
+This is the main menu page for Astro. It will allow you to select between different options, depending on what is available. When first running the program, the options are 
+* <b>New Game</b> which allows you to start exploring the Astroverious
+* <b>Exit</b> which will close the program entirely
+![Main Page](http://astroteam.github.io/Astro/website/mainPage.jpg)
 
 
 # Character Selection Menu
+When creating a new game, the first thing the player must do is select a race, class, and subclass of their character. The nuances between these is described more in [Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character). If the player would not like to pick their class, feel free to choose 'Done' which will select the default character.
 
+### Main Character Selection Screen
+![Character Selection Screen](http://astroteam.github.io/Astro/website/characterSelectionScreen.jpg)
 
+### Race
+![Character Selection Screen Race](http://astroteam.github.io/Astro/website/characterSelectionScreenRace.jpg)
+
+### Class
+![http://astroteam.github.io/Astro/website/characterSelectionScreenClass.jpg](Character Selection Screen Class)
+
+### Subclass
+![http://astroteam.github.io/Astro/website/characterSelectionScreenSubclass.jpg](Character Selection Screen Subclass)
 
 
 # Play Screen
