@@ -24,8 +24,6 @@
 
 [Items](https://github.com/AstroTeam/Astro/wiki/Items)
 
-[Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)
-
 [GUI](https://github.com/AstroTeam/Astro/wiki/GUI)
 
 [Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
