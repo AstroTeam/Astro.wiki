@@ -1,4 +1,13 @@
 [Back to Home](https://github.com/AstroTeam/Astro/wiki)
+### Page Contents
+[Main Menu](https://github.com/AstroTeam/Astro/wiki/GUI#Main-Menu)
+
+[Character Selection Menu](https://github.com/AstroTeam/Astro/wiki/GUI#character-selection-menu)
+
+[Play Screen](https://github.com/AstroTeam/Astro/wiki/GUI#play-screen)
+
+[Wiki Contents](https://github.com/AstroTeam/Astro/wiki/GUI#contents)
+
 
 # Main Menu
 This is the main menu page for Astro. It will allow you to select between different options, depending on what is available. When first running the program, the options are 
