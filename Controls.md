@@ -31,7 +31,7 @@ Playing the game can either be done on a keyboard or with an Xbox 360 Controller
 
 <b>enter</b>: This is an overall confirmation button, and can be utilized in almost any situation. This will confirm choices on any menu screen, when accessing you inventory, using the look function, utilizing range weapons, etc...
 
-<b>c</b>: This will allow the player to access their character's statistics. A [Character Menu]((https://github.com/AstroTeam/Astro/wiki/Gui) will appear on the screen.
+<b>c</b>: This will allow the player to access their character's statistics. A [Character Menu](https://github.com/AstroTeam/Astro/wiki/Gui) will appear on the screen.
 
 <b>m</b>: This will allow you to access a map of the dungeon, if the player has attained one through a console.
 
