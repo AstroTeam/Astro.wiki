@@ -1,13 +1,9 @@
 [Back to Home](https://github.com/AstroTeam/Astro/wiki)
 ### Page Contents
-[Main Menu](https://github.com/AstroTeam/Astro/wiki/GUI#Main-Menu)
-
-[Character Selection Menu](https://github.com/AstroTeam/Astro/wiki/GUI#character-selection-menu)
-
-[Play Screen](https://github.com/AstroTeam/Astro/wiki/GUI#play-screen)
-
-[Wiki Contents](https://github.com/AstroTeam/Astro/wiki/GUI#contents)
-
+[Main Menu](https://github.com/AstroTeam/Astro/wiki/GUI#Main-Menu)  
+[Character Selection Menu](https://github.com/AstroTeam/Astro/wiki/GUI#character-selection-menu)  
+[Play Screen](https://github.com/AstroTeam/Astro/wiki/GUI#play-screen)  
+[Wiki Contents](https://github.com/AstroTeam/Astro/wiki/GUI#contents)  
 
 # Main Menu
 [Back to Top](https://github.com/AstroTeam/Astro/wiki/GUI)
@@ -54,22 +50,16 @@ When creating a new game, the first thing the player must do is select a race, c
 ## Tile Info Screen
 This screens holds all of the info about a square unit on the map, called a tile, that is visible to the character
 
+## Pause Menu
+
 
 ## Contents
-[Back to Top](https://github.com/AstroTeam/Astro/wiki/GUI)
-
-[Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)
-
-[Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)
-
-[Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)
-
-[NPC](https://github.com/AstroTeam/Astro/wiki/NPC)
-
-[Items](https://github.com/AstroTeam/Astro/wiki/Items)
-
-[Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)
-
-[Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
-
+[Back to Top](https://github.com/AstroTeam/Astro/wiki/GUI)  
+[Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)  
+[Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)  
+[Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)  
+[NPC](https://github.com/AstroTeam/Astro/wiki/NPC)  
+[Items](https://github.com/AstroTeam/Astro/wiki/Items)  
+[Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)  
+[Controls](https://github.com/AstroTeam/Astro/wiki/Controls)  
 [Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
