@@ -23,10 +23,10 @@ This determines the character's <b>melee damage</b>. The higher this stat, the m
 This determines the character's <b>maximum health</b>. The higher this stat, the longer you can go without using a [MedKit](http://github.com/AstroTeam/Astro/wiki/Items). <i>Starting vitality is at 100. When leveling up, this number increases by 20.</i>
 
 ## Innate Abilities
-There are also 2 innate abilities that a player has. These are dependent of the player's choice of their main character.
+There are also some innate abilities that a player has. These are dependent of the player's choice of their main character. These are things that are attributes that all players need to take into account when playing Astro.
 
-### Dodge
-### ...
+Player level, hunger, (look up character stat page)
+...
 
 # Race
 [Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
