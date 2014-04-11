@@ -1,5 +1,7 @@
+### Damage Reduction
+### Dodge
 
-##Stance
+## Stance
 
 ## Melee
 
