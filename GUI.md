@@ -51,14 +51,14 @@ The map can be found in the right side of the Game Screen.
 ## Console Screen
 The Console Screen is the message log for the player. This gives you informative text describing the mind of the player and how you are interacting with the world around you.
 
-These messages can include combat messages, information about dropped items, warning about hunger or low health, and dialog from NPC.
+These messages can include combat messages, information about dropped [items](https://github.com/AstroTeam/Astro/wiki/items/), warning about [hunger or low health](https://github.com/AstroTeam/Astro/wiki/Main-Character#Stats/), and dialog from [NPC](https://github.com/AstroTeam/Astro/wiki/NPC/).
 
 This screen can be found in the bottom, left corner of the Game Screen.
 
 ## Tile Info Screen
 This screens holds all of the info about a square unit on the map, called a tile, that is visible to the character. This information includes the floor type, any items or furniture, and sometimes information about the infection.
 
-The default tile's information that is displayed is the one the character is currently standing. The player may also choose to use the [tile info look function](https://github.com/AstroTeam/Astro/wiki/Controls/) by pressing the 'l' button and moving around the map with the arrow keys.
+The default tile's information that is displayed is the one the character is currently standing. The player may also choose to use the tile info look function by pressing the 'l' button and moving around the map with the arrow keys.
 
 The Tile Info Screen can be found in the bottom, right corner of the Game Screen.
 
