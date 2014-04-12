@@ -1,10 +1,7 @@
-# Welcome to the Astro Wiki!
+# Welcome to the Astro Wiki!  
+##Please visit the [Astro Website](http://astroteam.github.io/Astro/)
 
 ![Astro Logo](http://astroteam.github.io/Astro/website/astroLogo.jpg)
-
-Please visit the [Astro Website](http://astroteam.github.io/Astro/), especially for our download!
-
-Please go to our Wikipedia Page, [Astro (Roguelike)](https://en.wikipedia.org/wiki/User:Intellectualtheft/Astro_(Roguelike)) for more info!
 
 ### About
 
