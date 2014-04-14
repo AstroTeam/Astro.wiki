@@ -18,7 +18,7 @@ A classified military space station - the Astroverious - communication signals h
 [Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)  
 [Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)  
 [NPC](https://github.com/AstroTeam/Astro/wiki/NPC)  
-[Combat](https://github.com/AstroTeam/Astro/wiki/Combat)
+[Combat](https://github.com/AstroTeam/Astro/wiki/Combat)  
 [Items](https://github.com/AstroTeam/Astro/wiki/Items)  
 [Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)  
 [GUI](https://github.com/AstroTeam/Astro/wiki/GUI)  
