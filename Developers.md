@@ -7,35 +7,35 @@ The methodology of software development taught in this course is Agile.
 The information in the below is current as of April 16, 2014.
 
 ### Mitchell Burgunder
-Words
+Combat System, Weapons, Hit Chance Randomization, and Container Class Reconstruction
 
 Graduation Date:  
 Major:  
 Contact Info:
 
 ### Garrett Cotton
-Words
+Artifacts, Scrolling Map, Saving & Loading, Leveling Scale, Vending Machines, Currency System, Companions, Food & Hydroponics
 
 Graduation Date: May 2015  
 Major: Computer Science  
 Contact Info: cottog8444@gmail.com, [GitHub](https://github.com/cottog)
 
 ### Shane Exterkamp
-Words
+Graphics/Art for everything, Map Rendering, Custom Lighting, Intercoms, Inventory Tablet
 
 Graduation Date: May 2016  
 Major: Computer Science Engineering  
 Contact Info: exterkamps@ufl.edu, [GitHub](https://github.com/exterkamps)
 
 ### Ryan Faries
-Words
+NPC creation and AI: including Turrets and Turret Consoles, Cleaning Robots, Security Bots, Gardener, Crawler, etc...
 
 Graduation Date: May 2015  
 Major: Computer Science and Mathematics  
 Contact Info: rfaries@cise.ufl.edu, [GitHub](https://github.com/Ryan82593)
 
 ### Shane Geller
-Words
+Inventory System, Character Statistics, Character Menu Screen, NPC Custom Loot Generation, Vending Machine UI, and Windows Distribution
 
 Graduation Date: May 2016  
 Major: Computer Science Engineering  
@@ -49,14 +49,14 @@ Major: Mathematics
 Contact Info: meghantking67@gmail.com, [GitHub](https://github.com/meghanking), [LinkedIn](http://www.linkedin.com/in/kingmeghan)
 
 ### Aaron Marquez
-Words
+Custom Rooms, Tutorial Creation, Infection Spreading, Random Dungeon Generation, and Linux Distribution
 
 Graduation Date: May 2016  
 Major: Computer Science Engineering  
 Contact Info: amarquez@cise.ufl.edu, [GitHub](https://github.com/marqueza)
 
 ### Wesley Olson
-Main Character, Leveling Stats, Xbox 360 Controls
+Main Character Structure, Leveling Stats, Level-up System, Xbox 360 Controls, Blink Grenades, and User Cheat-Sheet
 
 Graduation Date: May 2016  
 Major: Computer Engineering BS/MS Program  
