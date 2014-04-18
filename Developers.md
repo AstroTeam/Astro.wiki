@@ -28,7 +28,7 @@ Major: Computer Science Engineering
 Contact Info: exterkamps@ufl.edu, [GitHub](https://github.com/exterkamps)
 
 ### Ryan Faries
-NPC creation and AI: including Turrets and Turret Consoles, Cleaning Robots, Security Bots, Gardener, Crawler, etc...
+NPC creation and AI, Ranged Enemies, Grenadiers, Turrets and Turret Consoles, Vault/Key System, Engineers, Security Bots, Cleaning Robots, etc...
 
 Graduation Date: May 2015  
 Major: Computer Science and Mathematics  
@@ -58,7 +58,6 @@ Contact Info: amarquez@cise.ufl.edu, [GitHub](https://github.com/marqueza)
 ### Wesley Olson
 Main Character Structure, Leveling Stats, Level-up System, Xbox 360 Controls, Blink Grenades, and User Cheat-Sheet
 
-Graduation Date: May 2016  
 Major: Computer Engineering BS/MS Program  
 Contact Info: whozap@gmail.com, [GitHub](http://github.com/Cheeseflux)
 
