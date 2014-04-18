@@ -14,18 +14,11 @@
 
 
 ## Contents
-[Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)
-
-[Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)
-
-[Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)
-
-[NPC](https://github.com/AstroTeam/Astro/wiki/NPC)
-
-[Items](https://github.com/AstroTeam/Astro/wiki/Items)
-
-[GUI](https://github.com/AstroTeam/Astro/wiki/GUI)
-
-[Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
-
+[Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)  
+[Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)  
+[Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)  
+[NPC](https://github.com/AstroTeam/Astro/wiki/NPC)  
+[Items](https://github.com/AstroTeam/Astro/wiki/Items)  
+[GUI](https://github.com/AstroTeam/Astro/wiki/GUI)  
+[Controls](https://github.com/AstroTeam/Astro/wiki/Controls)  
 [Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
