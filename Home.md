@@ -1,5 +1,6 @@
 # Welcome to the Astro Wiki!  
 ##Please visit the [Astro Website](http://astroteam.github.io/Astro/)
+##Our download page is currently under testing
 
 ![Astro Logo](http://astroteam.github.io/Astro/website/astroLogo.jpg)
 
