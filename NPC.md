@@ -1,50 +1,39 @@
 [Back to Home](https://github.com/AstroTeam/Astro/wiki)
 
-## Hostile
+###Infected Crew Member
+Basic melee-based enemy, can be identified with red uniforms.
 
-### Infected Crewmember
-Most common, base melle. Red
+###Infected NCO
+Similar to the Infected Crew Member, but stronger, and can be identified with blue uniforms.
 
-### Infected NCO
-Stronger version of ^. Blue
+###Infected Officer
+Stronger variant of the Infected Crew Member, but stronger than the Infected NCO, and can be identified with white uniforms.
 
-### Infected Officer
-Stronger version of ^. White
+###Infected Marine
+A basic range-based enemy, equipped with a standard MLR.
 
-### Spore Creatures
-Strong Melle Base. Stronger than ^.  Rare, Leave a trail of infection whereever they walk
+###Infected Grenadier
+A special type of ranged-based enemy that will throw a random grenade at the player (EMP grenade, Frag grenade, or Firebomb). They also have a chance of randomly going berserk, where they will attack the nearest thing in sight, kamikazing with whatever grenade they have in hand.
 
-### Mini Spore Creature
-^Smaller and weaker. Walk over a tile with a certain amount of infection rate, they become ^
+###Infected Crawler
+A variant of the Infected Crew Member, that has its legs blown-off, making it difficult to hit, but it has slower movement.
 
-### Infected Marine
-Range Based. Carry MLR. Sim to crewmember. Will attack melle if you get close enough
+###Infected Engineer
+Weak melee-based enemy but, when you enter their line of sight, they will quickly construct and constantly repair a turret that will target you.
 
-### Turrett 
-Stationary range character that cannot melle.
+###Turret
+Turrets are stationary ranged-based enemies that are often found guarding the armories. By default, they will only attack the player and their companions, however, if you find a turret control console, you can attempt to hack it change who they target (based on intelligence and chance).
 
-### Infected Grenadier
-Range base class (grenades). Random change of throwing EMP, Frag, Firebomb grenades (form most to least likely). Start with 5 grenades. Normally they throw a grenade at players. They can bezerk/kamikaze at any time, but they will always do so if they have one grenade left. Bezerk means they will attack the closest actor, so they could actually attack enemies.
+###Security Bot
+Very strong melee based robot that are usually found in messhalls near vending machines. They are initially inactive, but if you attack them or their vending machines, they will activate and become hostile to you. They also drop keys, which can be used to open vaults found in the armories.
+###Infected Security Bot
+Stronger version of the Security Bot that are infected and can be found defending the teleporters to the next dungeon levels. You must destroy them before you progress a level.
 
-### Infected Security Bot
-Stairs bot. Guard the stairs and you cannot go down until you kill that enemy
+###Crazed Gardner
+Crazed Gardners can be found guarding and patroling hydroponic rooms. They are melee-based enemies that are initially neutral until you attempt to take any food from hydroponics.
 
-
-##  Can be Hostile
-
-### Engineers
-pretty low melle damange of all enemies. When a player first sees an engineer (FOV) drops a turret between them. An engineer continuously repairs the turrett before. If the turret is killed then the engineer will do melle.
-
-### Security Bot
-Strongest Enemy and strongest melle enemy. They defend the vending machine (they are inactive until you attack the vending machine) They will attack you.
-To attack a vending machine, press the ~, you can go to hostile and non hostile mode so you could attack and not attack the vending machine and not 
-
-## Non-Hostile
-
-### Cleaner Bot
-Non Hostile. They randomly spawn on the map. All cleaner bots start out as inactive. If they sense an infected tile near them, they will move around to infected tiles and clean.
-
-
+###Cleaner Bot
+These are neutral robots that can be found aboard the Astroverious. They are initially inactive, but as the infection spreads, they become active, attempting to clean any nearby infected tiles.
 
 ## Contents
 [Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)  
