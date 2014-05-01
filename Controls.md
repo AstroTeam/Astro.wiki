@@ -1,5 +1,5 @@
-[Back to Home](https://github.com/AstroTeam/Astro/wiki)
-
+[QWERTY Keyboard](https://github.com/AstroTeam/Astro/wiki/Controls#qwerty-keyboard)
+[Xbox 360 Controller](https://github.com/AstroTeam/Astro/wiki/Controls#xbox-360-controller)
 Playing the game can either be done on a keyboard or with an Xbox 360 Controller.
 
 ### QWERTY Keyboard
@@ -39,15 +39,27 @@ Playing the game can either be done on a keyboard or with an Xbox 360 Controller
 
 ### Xbox 360 Controller
 To use an Xbox 360 Controller, it will need to have a wired controller connected to your machine via USB port.
+To use an Xbox 360 Controller, it will need to be a wired controller connected to your machine via USB port.
 
+Run the python code in FreePIE. The homepage for the software: http://andersmalmgren.github.io/FreePIE/ 
+LTDiagonalMode has cleaner movements, but takes a minute to get used to because it is a little less intuitive. 
 
-## Contents
-[Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)  
-[Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)  
-[Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)  
-[NPC](https://github.com/AstroTeam/Astro/wiki/NPC)  
-[Combat](https://github.com/AstroTeam/Astro/wiki/Combat)  
-[Items](https://github.com/AstroTeam/Astro/wiki/Items)  
-[Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)  
-[GUI](https://github.com/AstroTeam/Astro/wiki/GUI)  
-[Meet the Developers!](https://github.com/AstroTeam/Astro/wiki/Developers)
+Xbox360 Key Bindings 
+-------------------- 
+<b>LeftStick</b>: Movement  
+<b>RightTrigger</b>: Fire  
+<b>RightBumper</b>: Save  
+<b>LeftBumper</b>: LeftMouseClick  
+<b>LeftThumb</b>: Wait  
+<b>RightThumb</b>: Look  
+<b>Start</b>: Menu/Enter  
+<b>LeftTrigger</b>: Shift(Also enables diagonal movement in LTDiagonalMode)  
+<b>Back</b>: Stairs  
+<b>A</b>: Enter  
+<b>B</b>: Grab  
+<b>X</b>: Character Menu  
+<b>Y</b>: Inventory  
+<b>LeftDPad</b>: Drop  
+<b>UpDPad</b>:	 StanceChange  
+<b>DPad(Up,Right,Down,Left)</b>: InventorySelection(a-d)  
+<b>RightStick(Up,Right,Down,Left)</b>: MoreInventorySelection(e-h)
