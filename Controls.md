@@ -1,5 +1,6 @@
-[QWERTY Keyboard](https://github.com/AstroTeam/Astro/wiki/Controls#qwerty-keyboard)
-[Xbox 360 Controller](https://github.com/AstroTeam/Astro/wiki/Controls#xbox-360-controller)
+[QWERTY Keyboard](https://github.com/AstroTeam/Astro/wiki/Controls#qwerty-keyboard)  
+[Xbox 360 Controller](https://github.com/AstroTeam/Astro/wiki/Controls#xbox-360-controller)  
+
 Playing the game can either be done on a keyboard or with an Xbox 360 Controller.
 
 ### QWERTY Keyboard
