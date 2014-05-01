@@ -1,8 +1,22 @@
 # Welcome to the Astro Wiki!  
-##Please visit the [Astro Website](http://astroteam.github.io/Astro/)
-##Our download page is currently under testing
 
 ![Astro Logo](http://astroteam.github.io/Astro/website/astroLogo.jpg)
+
+###Download Instructions
+
+The link below will download the zip file of the <a href="https://github.com/AstroTeam/Astro/">GitHub repo</a> of Astro.  
+Extract the files and find the Astro.exe, which is located in the astro_game folder.
+
+[Download Astro](https://github.com/AstroTeam/Astro/archive/master.zip)
+
+Windows users will be able to double-click Astro.exe and you should be able to play.
+
+Mac users will need to software (such as <a href="http://winebottler.kronenberg.org/">[WineBottler](</a>) which allow Windows programs to run on Unix-based systems.
+This will allow to to then double-click Astro.exe to play the game.
+
+Linux users 
+
+A youtube video explaining these instructions and playing through the tutorial can be found here: [Astro Video Demonstration](https://www.youtube.com/watch?v=4D_AX7gjTIM)
 
 ### About
 
