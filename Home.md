@@ -11,7 +11,7 @@ Extract the files and find the Astro.exe, which is located in the astro_game fol
 
 <b>Windows</b> users will be able to double-click Astro.exe and you should be able to play.
 
-<b>Mac</b> users will need to have software (such as <a href="http://winebottler.kronenberg.org/">[WineBottler](</a>) which allow Windows programs to run on Unix-based systems.  
+<b>Mac</b> users will need to have software (such as <a href="http://winebottler.kronenberg.org/">[WineBottler](</a>) which allow Windows programs to run on Mac machines.  
 This will allow to to then double-click Astro.exe to play the game.
 
 <b>Linux</b> users will need to have software (such as <a href = "https://winehq.org/">Wine</a>) which allow Windows programs to run on Linux machines.  
