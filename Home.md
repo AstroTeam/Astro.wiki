@@ -9,12 +9,13 @@ Extract the files and find the Astro.exe, which is located in the astro_game fol
 
 [Download Astro](https://github.com/AstroTeam/Astro/archive/master.zip)
 
-Windows users will be able to double-click Astro.exe and you should be able to play.
+<b>Windows</b> users will be able to double-click Astro.exe and you should be able to play.
 
-Mac users will need to software (such as <a href="http://winebottler.kronenberg.org/">[WineBottler](</a>) which allow Windows programs to run on Unix-based systems.
+<b>Mac</b> users will need to have software (such as <a href="http://winebottler.kronenberg.org/">[WineBottler](</a>) which allow Windows programs to run on Unix-based systems.  
 This will allow to to then double-click Astro.exe to play the game.
 
-Linux users 
+<b>Linux</b> users will need to have software (such as <a href = "https://winehq.org/">Wine</a>) which allow Windows programs to run on Linux machines.  
+This will allow to to then double-click Astro.exe to play the game.
 
 A youtube video explaining these instructions and playing through the tutorial can be found here: [Astro Video Demonstration](https://www.youtube.com/watch?v=4D_AX7gjTIM)
 
