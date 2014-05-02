@@ -60,14 +60,3 @@ Main Character Structure, Leveling Stats, Level-up System, Xbox 360 Controls, Bl
 
 Major: Computer Engineering BS/MS Program  
 Contact Info: whozap@gmail.com, [GitHub](http://github.com/Cheeseflux)
-
-
-## Contents
-[Astro Home](https://github.com/AstroTeam/Astro/wiki/Home)  
-[Roguelike Features](https://github.com/AstroTeam/Astro/wiki/Roguelike-Features)  
-[Main Character](https://github.com/AstroTeam/Astro/wiki/Main-Character)  
-[NPC](https://github.com/AstroTeam/Astro/wiki/NPC)  
-[Items](https://github.com/AstroTeam/Astro/wiki/Items)  
-[Rooms](https://github.com/AstroTeam/Astro/wiki/Rooms)  
-[GUI](https://github.com/AstroTeam/Astro/wiki/GUI)  
-[Controls](https://github.com/AstroTeam/Astro/wiki/Controls)
