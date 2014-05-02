@@ -1,9 +1,10 @@
 [Back to Home](https://github.com/AstroTeam/Astro/wiki)  
-[Race](https://github.com/AstroTeam/Astro/wiki/Main-Character#race)  
-[Classes](https://github.com/AstroTeam/Astro/wiki/Main-Character#class)  
-[Stats](https://github.com/AstroTeam/Astro/wiki/Main-Character#stats)  
+  
 
-This will your character which explore the Astroverius. A player chooses between 1 race, 1 class, and 1 subclass when starting a new game. Your choice affects your abilities and starting items.
+This will your character which explore the Astroverius. A player chooses between 1 
+[Race](https://github.com/AstroTeam/Astro/wiki/Main-Character#race) , 1 
+[Class](https://github.com/AstroTeam/Astro/wiki/Main-Character#class), and 1 
+Subclass when starting a new game. Your choice affects your [stats](https://github.com/AstroTeam/Astro/wiki/Main-Character#stats) and starting items.
 
 
 # Race
