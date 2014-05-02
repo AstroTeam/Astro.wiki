@@ -11,14 +11,13 @@ This will your character which explore the Astroverius. A player chooses between
 A player can choose from three races; [Human](https://github.com/AstroTeam/Astro/wiki/Main-Character#human), [Robot](https://github.com/AstroTeam/Astro/wiki/Main-Character#robot), and [Alien](https://github.com/AstroTeam/Astro/wiki/Main-Character#alien). This choice of race does not affect you which class you can choose.
 
 ### Human
-* Base class. 
-* Flat starting stats with no innate specialization.
+Base class. Flat starting stats with no innate specialization. Adequate at everything. Gets an edible companion.
 
 ### Robot
-High starting vitality, strength, and intelligence. Runs on an internal chemical converter that turns human food into a small amount of power.
+High starting vitality, strength, and intelligence. Runs on an internal chemical converter that turns human food into a small amount of power. Gets a heavily-armored companion.
 
 ### Alien
-Low base stats. Absorbs teleporter energy and can store insane amounts of food to prevent hunger for weeks.
+Low base stats. Can store insane amounts of food to prevent hunger for weeks. Gets a strong beastly companion.
 
 
 # Class
@@ -28,9 +27,7 @@ Low base stats. Absorbs teleporter energy and can store insane amounts of food t
 ## Marine
 [Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
 
-Marine character have combat-focused specialties.
-
-Each marine character starts with gun with cheap parts.
+Combat-focused specialties. Starts with gun with cheap parts.
 
 ###Infantry
 * Bonus starting dexterity.
@@ -46,9 +43,7 @@ Each marine character starts with gun with cheap parts.
 ## Explorer
 [Back to Top](https://github.com/AstroTeam/Astro/wiki/Main-Character)
 
-Explorer characters class have utility-based specialties.
-
-Each explorer character starts with a combat knife.
+Explorer characters class have utility-based specialties. Each explorer character starts with a combat knife.
 
 ###Survivalist
 * Bonus starting vitality
