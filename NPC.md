@@ -55,3 +55,7 @@ Words
 ###Small Spore Creature
 Words  
 ![SmallSporeCreature](http://astroteam.github.io/Astro/website/SmallSporeCreature.png)
+
+###Zed Umber
+Words  
+![ZedUmber](http://astroteam.github.io/Astro/website/ZedUmber.png)
