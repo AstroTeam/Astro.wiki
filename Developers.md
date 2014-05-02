@@ -9,9 +9,9 @@ The information in the below is current as of April 16, 2014.
 ### Mitchell Burgunder
 Combat System, Weapons, Hit Chance Randomization, and Container Class Reconstruction
 
-Graduation Date:  
-Major:  
-Contact Info:
+Graduation Date: May 2016  
+Major: Computer Engineering  
+Contact Info: smoke signals
 
 ### Garrett Cotton
 Artifacts, Scrolling Map, Saving & Loading, Leveling Scale, Vending Machines, Currency System, Companions, Food & Hydroponics
