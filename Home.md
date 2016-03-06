@@ -4,7 +4,7 @@
 
 ###Download Instructions
 
-The link below will download the zip file of the <a href="https://github.com/AstroTeam/Astro/">GitHub repo</a> of Astro.  
+The link below will download the .zip file of the <a href="https://github.com/AstroTeam/Astro/">GitHub repo</a> of Astro.  
 Extract the files and find the Astro.exe, which is located in the astro_game folder.
 
 [Download Astro](https://github.com/AstroTeam/Astro/archive/master.zip)
